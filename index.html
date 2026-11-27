@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Prompt Quality Checker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">✦</div>
+            <h1>AI Prompt Quality Checker</h1>
+            <p>Evaluate your prompts and become a better prompt engineer!</p>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Left Side: Prompt Input -->
+            <section class="card input-card">
+
+                <h2>✍️ Enter Your Prompt</h2>
+                <p class="description">
+                    Paste your AI prompt below to check its quality.
+                </p>
+
+                <textarea
+                    id="promptInput"
+                    placeholder="Enter your AI prompt here..."
+                ></textarea>
+
+                <div id="errorMessage" class="error"></div>
+
+                <div class="button-group">
+                    <button id="checkBtn" class="check-btn">
+                        Check Prompt →
+                    </button>
+
+                    <button id="sampleBtn" class="sample-btn">
+                        Load Sample Prompt
+                    </button>
+
+                    <button id="clearBtn" class="clear-btn">
+                        Clear
+                    </button>
+                </div>
+
+                <div class="info-box">
+                    <strong>💡 Tip:</strong>
+                    A good prompt should contain a Role, Task,
+                    Context, Constraints and Output Format.
+                </div>
+
+            </section>
+
+            <!-- Right Side: Results -->
+            <section class="card result-card">
+
+                <h2>📊 Prompt Analysis</h2>
+                <p class="description">
+                    Your prompt quality report will appear here.
+                </p>
+
+                <!-- Score -->
+                <div class="score-section">
+                    <div class="score-circle">
+                        <span id="score">0</span>
+                        <small>/100</small>
+                    </div>
+
+                    <h3 id="rating">Not Evaluated</h3>
+                    <p id="ratingMessage">
+                        Check your prompt to see the results.
+                    </p>
+                </div>
+
+                <!-- Progress Bar -->
+                <div class="progress-section">
+                    <div class="progress-label">
+                        <span>Prompt Quality Score</span>
+                        <span id="progressText">0%</span>
+                    </div>
+
+                    <div class="progress-track">
+                        <div id="progressBar" class="progress-bar"></div>
+                    </div>
+                </div>
+
+                <!-- Component Results -->
+                <h3 class="section-title">
+                    Component Analysis
+                </h3>
+
+                <div id="resultsList" class="results-list">
+                    <div class="placeholder">
+                        Your analysis results will appear here.
+                    </div>
+                </div>
+
+                <!-- Suggestions -->
+                <div class="suggestions-section">
+                    <h3>💡 Improvement Suggestions</h3>
+
+                    <ul id="suggestionsList">
+                        <li>Enter a prompt and click Check Prompt.</li>
+                    </ul>
+                </div>
+
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <p>AI Prompt Quality Checker | Learn • Improve • Create</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
